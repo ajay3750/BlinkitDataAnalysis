@@ -1,0 +1,39 @@
+BLINKIT SALES ANALYSIS – PROBLEM STATEMENT & BUSINESS QUESTIONS
+
+PROBLEM STATEMENT
+The objective of this project is to conduct a comprehensive analysis of Blinkit’s sales performance, customer satisfaction, and inventory distribution. The analysis aims to identify key business insights and optimization opportunities by evaluating important KPIs and visual trends using Power BI. This will help stakeholders understand sales behavior, product performance, and outlet-level impact on revenue.
+
+KEY PERFORMANCE INDICATORS (KPIs)
+1. Total Sales – Overall revenue generated from all items sold.
+2. Average Sales – Average revenue per transaction.
+3. Number of Items – Total count of distinct items sold.
+4. Average Rating – Average customer rating for items sold.
+
+BUSINESS QUESTIONS / ANALYTICAL REQUIREMENTS
+
+1. How does fat content impact total sales?
+   - Analyze total sales based on fat content categories.
+   - Evaluate how average sales, number of items sold, and average ratings vary with fat content.
+
+2. Which item types contribute the most to total sales?
+   - Identify high-performing and low-performing item categories.
+   - Compare additional KPIs such as average sales, item count, and customer ratings across item types.
+
+3. How do different outlets perform in terms of sales when segmented by fat content?
+   - Compare total sales across outlets based on fat content.
+   - Assess outlet-wise variations in other KPIs.
+
+4. How does outlet establishment year or type influence total sales?
+   - Analyze sales trends based on outlet age or establishment type.
+   - Identify whether older or newer outlets perform better over time.
+
+5. What is the relationship between outlet size and total sales?
+   - Analyze how small, medium, and large outlets contribute to overall sales.
+   - Identify patterns between outlet size and revenue generation.
+
+6. How are sales distributed across different outlet locations?
+   - Evaluate geographic sales distribution.
+   - Identify high-performing and low-performing locations.
+
+EXPECTED OUTCOME
+The analysis should provide actionable insights into product demand, outlet performance, and customer preferences. These insights can be used to improve inventory planning, optimize outlet strategy, and enhance overall business performance.
